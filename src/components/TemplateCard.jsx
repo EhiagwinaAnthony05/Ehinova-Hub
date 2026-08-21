@@ -1,6 +1,6 @@
 import {useNavigate} from 'react-router-dom';
 import { ArrowUpRight, Eye, Heart, ShoppingBag, Star } from 'lucide-react';
-import TemplateArtwork from './TemplateArtWork';
+import TemplateArtwork from './TemplateArtwork';
 import './TemplateCard.css';
 
 export default function TemplateCard({ product, isWishlisted, onWishlist, onPreview, onAdd }) {
