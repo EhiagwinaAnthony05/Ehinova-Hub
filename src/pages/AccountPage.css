@@ -1,0 +1,53 @@
+.account-intro {
+  padding: 155px 0 82px;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 78% 30%, rgba(32,199,166,.18), transparent 25%),
+    linear-gradient(135deg, #090d0c 0%, #0e1714 58%, #10201c 100%);
+}
+.account-heading-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 35px; }
+.account-heading-row h1 { font: 700 clamp(52px, 7vw, 86px)/.98 'Manrope',sans-serif; letter-spacing: -.065em; margin: 20px 0 18px; }
+.account-heading-row p { margin: 0; color: rgba(255,255,255,.56); font-size: 15px; }
+.account-logout-link { min-height: 45px; padding: 0 18px; border: 1px solid rgba(255,255,255,.18); border-radius: 99px; display: inline-flex; align-items: center; gap: 8px; color: rgba(255,255,255,.8); font-size: 12px; }
+.account-logout-link:hover { color: var(--white); background: rgba(255,255,255,.07); }
+.account-content-section { padding: 78px 0 115px; background: var(--surface); }
+.account-layout { display: grid; grid-template-columns: 285px 1fr; gap: 27px; align-items: start; }
+.account-profile-card { padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+.account-avatar { width: 57px; height: 57px; border-radius: 17px; display: grid; place-items: center; background: var(--teal-soft); color: var(--teal-dark); margin-bottom: 20px; }
+.account-profile-card h2 { font: 700 21px/1.15 'Manrope',sans-serif; letter-spacing: -.035em; margin: 0 0 7px; }
+.account-profile-card > p { color: var(--muted); font-size: 11px; margin: 0 0 14px; word-break: break-word; }
+.account-profile-card > span { display: inline-flex; padding: 6px 9px; border-radius: 99px; background: #f0f3ef; color: #727b77; font-size: 9px; text-transform: uppercase; letter-spacing: .09em; }
+.account-profile-meta { display: flex; justify-content: space-between; align-items: end; margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--line); }
+.account-profile-meta small { color: var(--muted); font-size: 9px; }
+.account-profile-meta strong { font: 600 11px 'Manrope',sans-serif; }
+.account-main-column { display: grid; gap: 22px; }
+.account-stat-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+.account-stat-grid article { min-height: 157px; padding: 21px; border: 1px solid var(--line); border-radius: 16px; background: #fff; position: relative; }
+.account-stat-grid svg { position: absolute; top: 20px; right: 20px; color: var(--teal-dark); }
+.account-stat-grid span { display: block; color: var(--muted); font-size: 10px; }
+.account-stat-grid strong { display: block; font: 700 39px/1 'Manrope',sans-serif; margin: 25px 0 8px; }
+.account-stat-grid small { color: #929a96; font-size: 9px; }
+.account-empty-library { min-height: 360px; padding: 45px; border: 1px solid var(--line); border-radius: 18px; background: #fff; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.account-empty-icon { width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; background: #f0f4f0; color: #7c8983; margin-bottom: 22px; }
+.account-empty-library > span { color: var(--teal-dark); font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
+.account-empty-library h2 { font: 700 32px/1.05 'Manrope',sans-serif; letter-spacing: -.045em; margin: 13px 0 11px; }
+.account-empty-library p { max-width: 640px; color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0 0 24px; }
+
+@media (max-width: 820px) {
+  .account-heading-row { align-items: flex-start; flex-direction: column; }
+  .account-layout { grid-template-columns: 1fr; }
+  .account-profile-card { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; align-items: center; }
+  .account-avatar { grid-row: 1 / 4; margin: 0; }
+  .account-profile-card h2,
+  .account-profile-card > p { margin: 0; }
+  .account-profile-card > span { justify-self: start; }
+  .account-profile-meta { grid-column: 1 / -1; width: 100%; }
+}
+
+@media (max-width: 620px) {
+  .account-intro { padding: 130px 0 64px; }
+  .account-heading-row h1 { font-size: 52px; }
+  .account-stat-grid { grid-template-columns: 1fr; }
+  .account-stat-grid article { min-height: 130px; }
+  .account-empty-library { padding: 28px; }
+}

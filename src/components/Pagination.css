@@ -1,0 +1,42 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.pagination-pages {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 10px 18px;
+  border: 1px solid #ddd;
+  border-radius: 50px;
+  background: white;
+  cursor: pointer;
+}
+
+
+
+.pagination-pages button.active {
+  background: #20c7a6;
+  color: white;
+  border-color: #20c7a6;
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: #0f8e78;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+}

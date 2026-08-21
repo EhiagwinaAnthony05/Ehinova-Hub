@@ -1,0 +1,21 @@
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand-mark { width: 34px; height: 34px; position: relative; display: inline-block; }
+.brand-mark span {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  border: 2px solid var(--teal);
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+.brand-mark span:first-child { left: 2px; top: 2px; }
+.brand-mark span:last-child { right: 2px; bottom: 2px; border-color: currentColor; }
+.brand-copy { display: flex; align-items: baseline; gap: 3px; letter-spacing: -.04em; }
+.brand-copy strong { font: 800 20px/1 'Manrope', sans-serif; }
+.brand-copy small { font: 500 14px/1 'Manrope', sans-serif; color: var(--teal); }
+.brand img { width: 100%; height: auto; }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  width: 154px;
+}

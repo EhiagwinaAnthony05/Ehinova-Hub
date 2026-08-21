@@ -1,0 +1,24 @@
+.template-art { width: 100%; height: 100%; position: relative; padding: 30px 21px 0 30px; overflow: hidden; }
+.template-art::before { content: ''; position: absolute; width: 180px; height: 180px; border-radius: 50%; top: -60px; right: -40px; background: rgba(255,255,255,.32); }
+.art-browser { width: 88%; height: 221px; background: #f6f7f3; border-radius: 8px 8px 0 0; box-shadow: 0 19px 35px rgba(18,37,30,.18); overflow: hidden; position: relative; z-index: 1; }
+.art-bar { height: 20px; background: #202522; display: flex; gap: 3px; align-items: center; padding-left: 8px; }
+.art-bar span { width: 4px; height: 4px; border-radius: 50%; background: #66706b; }
+.art-page { padding: 10px; }
+.art-nav { display: flex; align-items: center; gap: 6px; height: 12px; }
+.art-nav b { font-size: 5px; margin-right: auto; }
+.art-nav i { width: 15px; height: 2px; background: #8e9792; }
+.art-nav button { border: 0; width: 26px; height: 8px; background: #1e2522; }
+.art-copy { margin-top: 11px; height: 105px; padding: 15px; background: #14201c; color: #fff; border-radius: 4px; position: relative; overflow: hidden; }
+.art-copy::after { content: ''; position: absolute; width: 85px; height: 85px; border-radius: 50%; background: rgba(61,198,158,.28); right: -16px; top: 11px; }
+.art-copy small { display: block; color: #7ed6be; font-size: 3.5px; letter-spacing: .13em; }
+.art-copy strong { display: block; margin-top: 7px; font: 600 17px/1 'Manrope', sans-serif; letter-spacing: -.05em; }
+.art-copy span { display: block; width: 29px; height: 3px; background: #e3e7e3; margin-top: 9px; }
+.art-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 5px; margin-top: 6px; }
+.art-grid i { height: 47px; background: #d6dbd5; border-radius: 2px; }
+.art-grid i:nth-child(2) { background: #3c4843; }
+.art-mobile { position: absolute; width: 68px; height: 139px; right: 11px; bottom: 8px; padding: 16px 8px 8px; border: 3px solid #101411; border-radius: 13px; background: #f5f6f1; z-index: 2; box-shadow: 0 14px 30px rgba(20,39,32,.25); transform: rotate(4deg); }
+.art-mobile > div { width: 19px; height: 3px; background: #151a18; border-radius: 9px; position: absolute; top: 6px; left: 50%; transform: translateX(-50%); }
+.art-mobile small { font-size: 3px; letter-spacing: .1em; }
+.art-mobile b { display: block; font: 700 9px 'Manrope', sans-serif; margin: 13px 0 24px; }
+.art-mobile span { display: block; height: 16px; background: #dce3dc; margin-top: 5px; border-radius: 2px; }
+.art-mobile span:last-child { background: #21312b; }

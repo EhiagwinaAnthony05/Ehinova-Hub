@@ -1,0 +1,71 @@
+.site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 50;
+  color: var(--white);
+}
+.nav-shell {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,.14);
+}
+.main-nav { display: flex; align-items: center; gap: 30px; margin-left: auto; margin-right: 34px; }
+.main-nav a { font-size: 14px; color: rgba(255,255,255,.78); transition: color .2s; }
+.main-nav a:hover { color: var(--white); }
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.icon-button, .menu-button {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  border-radius: 999px;
+  color: var(--white);
+  cursor: pointer;
+}
+.icon-button:hover, .menu-button:hover { background: rgba(255,255,255,.1); }
+.cart-button {
+  height: 42px;
+  padding: 0 7px 0 14px;
+  border: 1px solid rgba(255,255,255,.2);
+  background: rgba(255,255,255,.08);
+  color: var(--white);
+  border-radius: 999px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+}
+.cart-button span { font-size: 14px; }
+.cart-button b { min-width: 28px; height: 28px; display: grid; place-items: center; border-radius: 99px; background: var(--teal); color: var(--ink); font-size: 12px; }
+.menu-button { display: none; }
+
+.mobile-auth-link { display: none; }
+.inner-route-shell .site-header { position: absolute; }
+.app-shell:has(.auth-page) .site-header { background: rgba(8,12,11,.98); }
+
+@media (max-width: 1050px) {
+  .main-nav { gap: 18px; margin-right: 16px; }
+  .main-nav a { font-size: 12px; }
+}
+
+@media (max-width: 820px) {
+  .desktop-only { display: none; }
+  .menu-button { display: grid; }
+  .nav-shell { height: 72px; }
+  .main-nav { position: absolute; top: 72px; left: 20px; right: 20px; background: rgba(11,17,15,.97); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; align-items: stretch; gap: 0; opacity: 0; visibility: hidden; transform: translateY(-8px); transition: .2s; }
+  .main-nav.is-open { opacity: 1; visibility: visible; transform: translateY(0); }
+  .main-nav a { padding: 13px 5px; border-bottom: 1px solid rgba(255,255,255,.07); }
+  .main-nav a:last-child { border: 0; }
+  .mobile-auth-link { display: block; }
+  .main-nav .mobile-signup-link { color: var(--teal); }
+}
+
+@media (max-width: 620px) {
+  .cart-button span { display: none; }
+  .cart-button { padding-left: 11px; }
+}
